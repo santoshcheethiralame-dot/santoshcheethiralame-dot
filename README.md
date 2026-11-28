@@ -25,8 +25,6 @@
 ```python
 class Santosh:
     def __init__(self):
-        self.location   = "Bengaluru, India"
-        self.education  = "CS @ PES University"
         self.focus      = "Systems · AI safety · backend"
         self.research   = "Introspection vs confabulation in LLMs · RAG & agent safety"
 
